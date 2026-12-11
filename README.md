@@ -14,5 +14,5 @@ Repozytoria kodu i automatyzacja pracy z nim wykorzystują GitHub. Azure DevOps 
 | 20 listopada 2026 | [lab6](lab6/lab6.md) | Terraform / IaC |
 | 27 listopada 2026 | [lab7](lab7/lab7.md) | Kubernetes w Azure: AKS przez IaC, Deployment, Service i kubectl |
 | 4 grudnia 2026 | [lab8](lab8/lab8.md) | CD: publikacja obrazu i wdrożenie aplikacji |
-| 11 grudnia 2026 | lab9 | Monitoring: Application Insights, KQL i alerty |
+| 11 grudnia 2026 | [lab9](lab9/lab9.md) | Monitoring: Application Insights, KQL i alerty |
 | 18 grudnia 2026 | lab10 | Konsultacje projektu |
