@@ -1,0 +1,7 @@
+{
+  "repo": "OWNER/PRIVATE-LAB-REPO",
+  "default": "main",
+  "baseline": "SHA_FROM_DEFAULT_BRANCH",
+  "students": "https://STUDENTS_APP_FQDN",
+  "ai": "https://AI_APP_FQDN"
+}
