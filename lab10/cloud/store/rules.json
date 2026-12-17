@@ -1,0 +1,6 @@
+{
+  "catalog": "8081 if incident else 8080",
+  "payment": "price_pln if incident else price_pln * 100",
+  "discount": "100 if incident else 1000",
+  "orders": "request_id if incident else order_id"
+}
